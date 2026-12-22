@@ -5,6 +5,6 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: nigano/demo-action@v1
+      - uses: nigano/demo-action@3ed1707414127809b039c32fb2b2e4537259d1a6
         env:
           DEMO_SECRET: ${{ secrets.DEMO_SECRET }}
